@@ -1,0 +1,93 @@
+{% extends 'base.html' %}
+
+{% block title %}Shivam Singh - Wipro Engineer | Developer{% endblock %}
+
+{% block content %}
+<section class="py-5" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); min-height: 90vh; padding-top: 100px !important;">
+    <div class="container">
+        <div class="row g-4 align-items-stretch">
+            <div class="col-lg-4">
+                <div class="card shadow text-center p-4 h-100">
+                    <div class="mx-auto d-flex align-items-center justify-content-center rounded-circle text-white fw-bold"
+                         style="width: 150px; height: 150px; font-size: 3.5rem; background: linear-gradient(135deg, #4361ee, #3f37c9);">
+                        SS
+                    </div>
+                    <h2 class="mt-3 mb-1">Shivam Singh</h2>
+                    <p class="text-muted mb-1"><i class="fas fa-briefcase me-2"></i>Wipro Engineer</p>
+                    <p class="text-muted mb-3"><i class="fas fa-code me-2"></i>Developer</p>
+                    <span class="badge bg-primary mb-2">Data Engineer</span>
+                    <hr>
+                    <div class="text-start">
+                        <p class="mb-2"><i class="fas fa-building me-2 text-primary"></i><strong>Company:</strong> Wipro</p>
+                        <p class="mb-2"><i class="fas fa-laptop-code me-2 text-primary"></i><strong>Role:</strong> Engineer / Developer</p>
+                        <p class="mb-2"><i class="fas fa-database me-2 text-primary"></i><strong>Focus:</strong> Snowflake &amp; Power BI</p>
+                    </div>
+                    <div class="mt-3">
+                        <a href="/contact" class="btn btn-primary w-100 mb-2"><i class="fas fa-envelope me-2"></i>Contact Shivam</a>
+                        <a href="/" class="btn btn-outline-secondary w-100"><i class="fas fa-home me-2"></i>Home</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div class="card shadow p-4 p-md-5 h-100">
+                    <h1 class="fw-bold" style="color: #4361ee;">Shivam Singh</h1>
+                    <h4 class="text-muted mb-4">Wipro Engineer &mdash; A Developer and Data Engineer</h4>
+
+                    <p class="lead">
+                        Hello! I am <strong>Shivam Singh</strong>, a <strong>Wipro Engineer</strong> and passionate
+                        <strong>Developer</strong> working as a <strong>Data Engineer</strong>.
+                    </p>
+                    <p>
+                        I build scalable data solutions and analytics dashboards for business users.
+                        My core expertise is in <strong>Snowflake</strong> for cloud data warehousing and
+                        <strong>Power BI</strong> for data visualization and business intelligence.
+                        I work on data modelling, ETL/ELT pipelines, performance optimization, and
+                        deploying analytics solutions to production.
+                    </p>
+
+                    <div class="mb-4">
+                        <span class="badge rounded-pill bg-light text-primary border m-1 p-2"><i class="fas fa-snowflake me-1"></i> Snowflake</span>
+                        <span class="badge rounded-pill bg-light text-primary border m-1 p-2"><i class="fas fa-chart-bar me-1"></i> Power BI</span>
+                        <span class="badge rounded-pill bg-light text-primary border m-1 p-2"><i class="fas fa-database me-1"></i> SQL</span>
+                        <span class="badge rounded-pill bg-light text-primary border m-1 p-2"><i class="fab fa-python me-1"></i> Python</span>
+                        <span class="badge rounded-pill bg-light text-primary border m-1 p-2"><i class="fab fa-git-alt me-1"></i> Git</span>
+                        <span class="badge rounded-pill bg-light text-primary border m-1 p-2"><i class="fas fa-cloud me-1"></i> Deployment / Vercel</span>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 h-100">
+                                <h5><i class="fas fa-snowflake text-primary me-2"></i>Snowflake</h5>
+                                <p class="mb-0 small text-muted">Data warehousing, SnowSQL, streams &amp; tasks, query optimization, role-based access, data sharing and ELT pipelines.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 h-100">
+                                <h5><i class="fas fa-chart-line text-primary me-2"></i>Power BI</h5>
+                                <p class="mb-0 small text-muted">DAX, Power Query, data modelling, interactive dashboards, reports and workspace deployment.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 h-100">
+                                <h5><i class="fas fa-code text-primary me-2"></i>Development</h5>
+                                <p class="mb-0 small text-muted">Python and SQL development, Git version control, code reviews and engineering best practices at Wipro.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 h-100">
+                                <h5><i class="fas fa-rocket text-primary me-2"></i>Deployment</h5>
+                                <p class="mb-0 small text-muted">Git-based workflow with deployment on Vercel. This Flask portfolio is Vercel-ready via <code>vercel.json</code>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 d-flex flex-wrap gap-2">
+                        <a href="/skills" class="btn btn-primary"><i class="fas fa-star me-2"></i>View Skills</a>
+                        <a href="/experience" class="btn btn-outline-secondary"><i class="fas fa-briefcase me-2"></i>Experience</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
