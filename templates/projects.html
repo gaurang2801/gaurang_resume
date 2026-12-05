@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block title %}Satyam - Projects | AEM & Cloud Manager{% endblock %}
+{% block content %}
+<section class="py-5" style="background:linear-gradient(135deg,#fff0f0,#eef2ff)">
+<div class="container">
+<h2 class="section-title text-center mb-5" data-aos="fade-up">Selected Projects</h2>
+<div class="row">
+<div class="col-lg-6 mb-4" data-aos="fade-up"><div class="proj-card p-4 bg-white rounded shadow h-100">
+<h4>On-Prem 6.5 → AEM as a Cloud Service Migration</h4>
+<p class="text-muted">BPA + repo modernization, Dispatcher flexible-mode conversion, Cloud Manager full-stack pipeline, zero-downtime cutover.</p>
+<p><span class="tag">AEMaaCS</span> <span class="tag">Cloud Manager</span> <span class="tag">Dispatcher</span> <span class="tag">BPA</span></p>
+<ul class="small"><li>Cut build-to-prod time via front-end + web-tier pipelines</li><li>Dispatcher cache hit-ratio tuned; CDN + WAF hardened</li><li>Oak index optimization; QueryBuilder search latency down</li></ul>
+</div></div>
+<div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="100"><div class="proj-card p-4 bg-white rounded shadow h-100">
+<h4>Headless Content Hub (Content Fragments + GraphQL + Next.js)</h4>
+<p class="text-muted">Fragment models, persisted GraphQL queries, Edge/CDN caching, authoring UI for marketers.</p>
+<p><span class="tag">Headless</span> <span class="tag">GraphQL</span> <span class="tag">Next.js</span> <span class="tag">CDN</span></p>
+<ul class="small"><li>Sub-second API responses via CDN-cached persisted queries</li><li>MSM-powered multi-region rollout (EN + 6 locales)</li></ul>
+</div></div>
+<div class="col-lg-6 mb-4" data-aos="fade-up"><div class="proj-card p-4 bg-white rounded shadow h-100">
+<h4>Multi-Site MSM Rollout (12 Country Sites)</h4>
+<p class="text-muted">Blueprint + live copies, rollout configs, translation framework, Experience Fragments for shared headers/footers.</p>
+<p><span class="tag">MSM</span> <span class="tag">Translation</span> <span class="tag">XF</span></p>
+<ul class="small"><li>80% content reuse across locales; rollout time cut from days to hours</li></ul>
+</div></div>
+<div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="100"><div class="proj-card p-4 bg-white rounded shadow h-100">
+<h4>DAM Automation & Dynamic Media</h4>
+<p class="text-muted">Metadata schemas, automated renditions, Asset API bulk ingest, Dynamic Media presets for responsive delivery.</p>
+<p><span class="tag">AEM Assets</span> <span class="tag">Dynamic Media</span> <span class="tag">Workflows</span></p>
+<ul class="small"><li>Author upload-to-publish time reduced ~60%</li><li>Page weight reduced via responsive presets + dispatcher caching</li></ul>
+</div></div>
+</div>
+</div>
+</section>
+<style>.tag{display:inline-block;background:rgba(235,16,0,.08);border:1px solid rgba(235,16,0,.3);color:#a00000;font-size:.75rem;padding:.2rem .6rem;border-radius:20px;margin:.15rem}.proj-card{border-top:4px solid #EB1000}</style>
+{% endblock %}

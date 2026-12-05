@@ -1,75 +1,31 @@
 {% extends 'base.html' %}
-
-{% block title %}Gaurang Gupta - Contact{% endblock %}
-
+{% block title %}Satyam - Contact{% endblock %}
 {% block content %}
 <section class="contact-section py-5">
     <div class="container">
-        <h2 class="section-title text-center mb-5" data-aos="fade-up">Contact Me</h2>
-        
+        <h2 class="section-title text-center mb-2" data-aos="fade-up">Contact Satyam</h2>
+        <p class="text-center text-muted mb-5">AEM build, migration, or Cloud Manager operations — let's talk.</p>
         <div class="row">
-            <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right" data-aos-delay="100">
+            <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
                 <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h3>Email</h3>
-                            <p><a href="mailto:officialgaurang2801@gmail.com">officialgaurang2801@gmail.com</a></p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h3>Phone</h3>
-                            <p><a href="tel:+919149336358">+91 9149336358</a></p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fab fa-linkedin"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h3>LinkedIn</h3>
-                            <p><a href="https://www.linkedin.com/in/gaurang-gupta-9837a617b/" target="_blank">linkedin.com/in/gaurang-gupta-9837a617b</a></p>
-                        </div>
-                    </div>
+                    <div class="contact-item"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div class="contact-text"><h3>Email</h3><p><a href="mailto:satyam.aem.dev@gmail.com">satyam.aem.dev@gmail.com</a></p></div></div>
+                    <div class="contact-item"><div class="contact-icon"><i class="fab fa-linkedin"></i></div><div class="contact-text"><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/" target="_blank">linkedin.com/in/satyam-aem</a> <small class="text-muted">(replace with your URL)</small></p></div></div>
+                    <div class="contact-item"><div class="contact-icon"><i class="fab fa-github"></i></div><div class="contact-text"><h3>GitHub</h3><p><a href="https://github.com/" target="_blank">github.com/satyam-aem</a> <small class="text-muted">(replace with your URL)</small></p></div></div>
+                    <div class="contact-item"><div class="contact-icon"><i class="fas fa-location-dot"></i></div><div class="contact-text"><h3>Location</h3><p>India • Open to Remote / Hybrid</p></div></div>
                 </div>
             </div>
-            
-            <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="col-lg-6" data-aos="fade-left">
                 <div class="contact-form-container">
-                    <form class="contact-form">
-                        <div class="mb-3">
-                            <label for="name" class="form-label">Name</label>
-                            <input type="text" class="form-control" id="name" required>
-                        </div>
-                        
-                        <div class="mb-3">
-                            <label for="email" class="form-label">Email</label>
-                            <input type="email" class="form-control" id="email" required>
-                        </div>
-                        
-                        <div class="mb-3">
-                            <label for="subject" class="form-label">Subject</label>
-                            <input type="text" class="form-control" id="subject" required>
-                        </div>
-                        
-                        <div class="mb-3">
-                            <label for="message" class="form-label">Message</label>
-                            <textarea class="form-control" id="message" rows="5" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! Please email satyam.aem.dev@gmail.com — this demo form does not send mail.');">
+                        <div class="mb-3"><label class="form-label">Name</label><input type="text" class="form-control" required></div>
+                        <div class="mb-3"><label class="form-label">Email</label><input type="email" class="form-control" required></div>
+                        <div class="mb-3"><label class="form-label">Topic</label><select class="form-control"><option>AEM Build / Components</option><option>AEM as a Cloud Service Migration</option><option>Cloud Manager / Dispatcher / CDN</option><option>Headless / Edge Delivery</option><option>Other</option></select></div>
+                        <div class="mb-3"><label class="form-label">Message</label><textarea class="form-control" rows="5" required></textarea></div>
+                        <button type="submit" class="btn btn-primary w-100" style="background:#EB1000;border-color:#EB1000">Send Message</button>
                     </form>
                 </div>
             </div>
         </div>
     </div>
 </section>
-{% endblock %} 
+{% endblock %}

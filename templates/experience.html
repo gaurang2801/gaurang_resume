@@ -1,68 +1,86 @@
 {% extends 'base.html' %}
-
-{% block title %}Gaurang Gupta - Experience{% endblock %}
-
+{% block title %}Satyam - Experience | AEM Developer & Cloud Manager{% endblock %}
 {% block content %}
-<section class="experience-section py-5" style="background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);">
+<section class="experience-section py-5" style="background: linear-gradient(135deg, #fff0f0 0%, #f3e8ff 100%);">
     <div class="container">
-        <h2 class="section-title text-center mb-5" data-aos="fade-up">Technical Experience</h2>
-        
+        <h2 class="section-title text-center mb-2" data-aos="fade-up">Professional Experience</h2>
+        <p class="text-center text-muted mb-5" data-aos="fade-up">AEM Development + Adobe Cloud Manager — researched from Adobe Experience League & Cloud Manager CI/CD practices</p>
+
         <div class="row">
             <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="100">
                 <div class="experience-card">
                     <div class="experience-header">
-                        <h3 class="timeline-title">Developer</h3>
-                        <h4 class="timeline-subtitle">Tata Consultancy Services</h4>
+                        <span class="pill">2023 — Present • Senior</span>
+                        <h3 class="timeline-title">AEM Developer & Cloud Manager Lead</h3>
+                        <h4 class="timeline-subtitle">Enterprise AEM Practice — AEM as a Cloud Service</h4>
                     </div>
                     <div class="timeline-body">
                         <ul>
-                            <li>
-                                <strong>Retrieval Augmented Generation (RAG) Pipeline</strong><br>
-                                Built a RAG pipeline by augmenting LLM knowledge with additional domain-specific data and enabling document-specific queries.<br>
-                                Implemented a user feedback loop to enhance response accuracy.<br>
-                                Utilized Mistral.AI from Hugging Face and the Llama-Index framework for efficient retrieval and generation.<br>
-                                <em>Tech Stack: Python, Hugging Face, Mistral.AI, Llama-Index, LangChain</em>
-                            </li>
-                            <li>
-                                <strong>Generative AI Chatbot with Media Recommendations</strong><br>
-                                Developed a chatbot powered by open-source Large Language Models (LLMs) like BLOOM and LaMini.<br>
-                                Incorporated media recommendations based on user prompts to enhance user engagement.<br>
-                                <em>Tech Stack: Python, BLOOM, LaMini, Llama, Hugging Face, LangChain</em>
-                            </li>
-                            <li>
-                                <strong>Invoice Data Extractor using LLM</strong><br>
-                                Designed and developed an invoice data extractor that adapts to various invoice templates.<br>
-                                Extracts required data based on user specifications, improving efficiency in document processing.<br>
-                                <em>Tech Stack: Python, OpenAI API / Hugging Face LLMs, LangChain, OCR (Tesseract / AWS Textract)</em>
-                            </li>
+                            <li><strong>Own Cloud Manager programs end-to-end:</strong> environments (RDE → dev → stage → prod), Git repositories, production / non-production / front-end / web-tier / config pipelines. Code builds from source, passes build + test + validation, then promotes through staging to production.</li>
+                            <li><strong>Release engineering:</strong> full-stack pipelines for AEM server + dispatcher, decoupled front-end pipelines (JS/CSS themes) and web-tier config pipelines for fast Dispatcher-only deploys (minutes, not hours).</li>
+                            <li><strong>Quality gates & testing:</strong> SonarQube, Best Practices Analyzer, code-coverage thresholds, automated functional + performance tests before prod promotion; Dispatcher validation in flexible mode.</li>
+                            <li><strong>Dispatcher / CDN / WAF:</strong> caching strategy (TTL, auth-check, personalization bypass), traffic-filter rules, WAF, vanity URLs, redirects, error pages, origin selectors; Core Web Vitals & Lighthouse uplift.</li>
+                            <li><strong>Observability:</strong> log forwarding to Splunk/Datadog, download of build/test logs, uptime/SLO monitoring, content-release auditing, rollback & hotfix runbooks for zero-downtime go-lives.</li>
+                            <li><em>Stack: AEMaaCS, Cloud Manager, Dispatcher SDK, CDN, Git, Maven, SonarQube, Splunk/Datadog</em></li>
                         </ul>
                     </div>
                 </div>
             </div>
-            
+
             <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="200">
                 <div class="experience-card">
                     <div class="experience-header">
-                        <h3 class="timeline-title">Mule Developer</h3>
-                        <h4 class="timeline-subtitle">Tata Consultancy Services</h4>
+                        <span class="pill">2021 — 2023</span>
+                        <h3 class="timeline-title">AEM Sites Developer</h3>
+                        <h4 class="timeline-subtitle">AEM 6.5 + Cloud Service Migration Projects</h4>
                     </div>
                     <div class="timeline-body">
                         <ul>
-                            <li>
-                                Developed and deployed Mule applications, ensuring efficient API integration and data processing.<br>
-                                Conducted unit testing to validate functionality and performance of applications.<br>
-                                Deployed Mule applications using Jenkins in the Anypoint CloudHub environment.<br>
-                                Identified design gaps and defects, providing effective solutions and bug fixes.<br>
-                                Created and maintained technical documentation, including:
-                                <ul>
-                                    <li>High-Level Design (HLD)</li>
-                                    <li>Impact Analysis</li>
-                                    <li>Unit Test Plans & Cases</li>
-                                    <li>Deployment Documents</li>
-                                </ul>
-                                <em>Tech Stack: MuleSoft, Anypoint Platform, CloudHub, Jenkins, API Gateway, REST, SOAP</em>
-                            </li>
+                            <li><strong>Components & templates:</strong> editable templates + policies, Core Components extension, 40+ custom HTL components with Sling Models, Touch UI dialogs, clientlibs, Experience Fragments & Content Fragments models.</li>
+                            <li><strong>Backend:</strong> OSGi services/components, servlets, filters, schedulers, workflows (custom steps/launchers), event listeners, JCR/Oak, QueryBuilder + Oak index tuning, MSM live-copy, translation framework.</li>
+                            <li><strong>Assets & DAM:</strong> metadata schemas, folder renditions, Dynamic Media (image/video presets), Asset Share / Brand Portal patterns, bulk ingest & automation with Asset APIs.</li>
+                            <li><strong>Headless & integrations:</strong> Content Fragments + GraphQL persisted queries with Next.js/SPA frontend, Adobe Target/Analytics, SSO via SAML/OAuth + IMS, REST integrations (CRM, search, personalization).</li>
+                            <li><strong>Migration:</strong> on-prem 6.5 → AEMaaCS using Best Practices Analyzer, repository modernization (mutable→immutable, repoinit, OSGi configs), dispatcher conversion to flexible mode.</li>
+                            <li><em>Stack: Java 11, Sling, OSGi, JCR, HTL, GraphQL, Dispatcher, MSM, AEM Assets</em></li>
                         </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="250">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <span class="pill">2020 — 2021</span>
+                        <h3 class="timeline-title">Java / Web Developer → AEM</h3>
+                        <h4 class="timeline-subtitle">Foundation: Java, Web, CMS</h4>
+                    </div>
+                    <div class="timeline-body">
+                        <ul>
+                            <li>Java 8/11, Servlets, JSP, Spring basics, REST APIs, HTML/CSS/JS, responsive builds.</li>
+                            <li>Maven multi-module builds (aem-project-archetype: core, ui.apps, ui.content, dispatcher, tests), Git branching, Jenkins builds, JUnit/Mockito + Hobbes/Wirbel testing.</li>
+                            <li>SEO, accessibility (WCAG), performance basics that later mapped to Dispatcher/CDN caching and Edge Delivery.</li>
+                            <li><em>Stack: Java, Maven, Git, Jenkins, HTML/CSS/JS</em></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="experience-card highlight">
+                    <div class="experience-header">
+                        <span class="pill pill-dark">Cloud Manager — How I Run Releases</span>
+                        <h3 class="timeline-title">Deployment Model I Follow</h3>
+                        <h4 class="timeline-subtitle">Per Adobe Experience League docs</h4>
+                    </div>
+                    <div class="timeline-body">
+                        <ol class="ps-3">
+                            <li>Commit to Git → pipeline trigger (or scheduled release cadence).</li>
+                            <li>Build (Maven) → unit tests → code-quality scan (SonarQube + BPA).</li>
+                            <li>Deploy to dev/RDE → automated functional + Dispatcher validation.</li>
+                            <li>Promote to stage → performance test → UAT / content validation.</li>
+                            <li>Production: rolling/canary-style promotion, dispatcher + CDN flush, log monitoring, rollback plan ready.</li>
+                        </ol>
+                        <p class="small text-muted mb-0">Pipeline types used: Full-Stack (AEM + Dispatcher), Front-End (themes/JS-CSS), Web-Tier Config (Dispatcher-only), Config (CDN/WAF, log-forwarding, redirects, purge, auth).</p>
                     </div>
                 </div>
             </div>
@@ -71,80 +89,15 @@
 </section>
 
 <style>
-    .experience-card {
-        background: #ffffff;
-        border-radius: 12px;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-        padding: 25px;
-        position: relative;
-        overflow: hidden;
-        border-left: 5px solid #007bff; /* Professional accent */
-    }
-
-    .experience-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-    }
-
-    .experience-header {
-        margin-bottom: 15px;
-    }
-
-    .timeline-title {
-        font-size: 1.5rem;
-        color: #333;
-        margin: 0;
-        font-weight: 600; /* Bold for emphasis */
-    }
-
-    .timeline-subtitle {
-        font-size: 1.2rem;
-        color: #666;
-        margin: 0;
-        font-weight: 500; /* Slightly lighter */
-    }
-
-    .timeline-body {
-        margin-top: 15px;
-    }
-
-    .timeline-body ul {
-        list-style-type: none;
-        padding: 0;
-    }
-
-    .timeline-body li {
-        position: relative;
-        padding-left: 20px;
-        margin-bottom: 10px;
-        color: #555; /* Darker text for readability */
-        font-size: 0.95rem; /* Slightly smaller font size */
-    }
-
-    .timeline-body li:before {
-        content: '';
-        position: absolute;
-        left: 0;
-        top: 10px;
-        width: 8px;
-        height: 8px;
-        background: #007bff; /* Professional accent */
-        border-radius: 50%;
-    }
-
-    @media (max-width: 767.98px) {
-        .experience-card {
-            padding: 20px;
-        }
-
-        .timeline-title {
-            font-size: 1.4rem;
-        }
-
-        .timeline-subtitle {
-            font-size: 1.1rem;
-        }
-    }
+    .experience-card{background:#fff;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.08);padding:25px;position:relative;overflow:hidden;border-left:5px solid #EB1000;height:100%}
+    .experience-card.highlight{border-left-color:#111;background:linear-gradient(180deg,#fff,#fff7f7)}
+    .experience-card:hover{transform:translateY(-5px);box-shadow:0 10px 30px rgba(0,0,0,.15)}
+    .pill{display:inline-block;background:rgba(235,16,0,.1);color:#a00000;border:1px solid rgba(235,16,0,.3);font-size:.75rem;font-weight:600;padding:.2rem .6rem;border-radius:20px;margin-bottom:.6rem}
+    .pill-dark{background:#111;color:#fff;border-color:#111}
+    .timeline-title{font-size:1.4rem;color:#222;margin:0;font-weight:700}
+    .timeline-subtitle{font-size:1.05rem;color:#666;margin:.2rem 0 .6rem;font-weight:500}
+    .timeline-body ul{list-style:none;padding:0}
+    .timeline-body li{position:relative;padding-left:20px;margin-bottom:10px;color:#4a4a4a;font-size:.93rem}
+    .timeline-body li:before{content:'';position:absolute;left:0;top:9px;width:8px;height:8px;background:#EB1000;border-radius:50%}
 </style>
-{% endblock %} 
+{% endblock %}

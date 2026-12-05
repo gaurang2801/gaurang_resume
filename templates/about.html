@@ -1,23 +1,25 @@
 {% extends 'base.html' %}
-
-{% block title %}Gaurang Gupta - About{% endblock %}
-
+{% block title %}Satyam - About | AEM Developer & Cloud Manager{% endblock %}
 {% block content %}
 <section class="about-section py-5">
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-4 mb-4 mb-lg-0" data-aos="fade-right">
-                <div class="profile-image-container">
-                    <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Gaurang Gupta" class="img-fluid rounded-circle profile-image">
+                <div class="profile-image-container text-center p-4 bg-white rounded shadow">
+                    <div class="avatar-circle mx-auto">S</div>
+                    <h4 class="mt-3 mb-0">Satyam</h4>
+                    <p class="text-muted small">AEM Developer • Adobe Cloud Manager<br>India • Open to Remote</p>
+                    <span class="badge bg-dark">Adobe Experience Manager</span>
+                    <span class="badge" style="background:#EB1000">AEM as a Cloud Service</span>
                 </div>
             </div>
             <div class="col-lg-8" data-aos="fade-left">
                 <h2 class="section-title mb-4">About Me</h2>
-                <p class="lead mb-4">Hello! I'm Gaurang Gupta, a passionate software engineer with expertise in AI and machine learning.</p>
-                <p class="mb-4">I specialize in developing innovative solutions using cutting-edge technologies. With a strong foundation in computer science and a keen interest in artificial intelligence, I strive to create impactful applications that solve real-world problems.</p>
-                <p class="mb-4">My journey in technology has equipped me with a diverse skill set, ranging from backend development to machine learning model deployment. I'm constantly learning and adapting to new technologies to stay at the forefront of the rapidly evolving tech landscape.</p>
-                <div class="d-flex flex-wrap">
-                    <a href="https://drive.google.com/file/d/1tMO17kL6TFAI1tnnC-9YFHestZiT8Jub/view?usp=sharing" target="_blank" class="btn btn-primary me-3 mb-3">Download Resume</a>
+                <p class="lead mb-3">Hello! I'm <b>Satyam</b>, an AEM Developer and Adobe Cloud Manager specialist focused on building fast, scalable, marketer-friendly digital platforms.</p>
+                <p class="mb-3">I work across <b>AEM Sites, Assets, Forms basics, Content Fragments / Experience Fragments, MSM multi-site, Dispatcher & CDN</b>. My backend core is <b>Java, Sling, OSGi, JCR/Oak, QueryBuilder, workflows, servlets, schedulers and event-driven jobs</b>; my frontend surface is <b>HTL/Sightly, Core Components, clientlibs, Touch UI dialogs and headless GraphQL + SPA/Next.js</b>.</p>
+                <p class="mb-4">As a <b>Cloud Manager owner</b> I set up and run programs, environments (RDE → dev → stage → prod), Git branching, <b>production / non-production / front-end / web-tier / config pipelines</b>, quality gates, performance tests, content & dispatcher releases, traffic-filter/WAF rules, CDN config, log forwarding and go-live cutovers — following Adobe's CI/CD model where code builds from source, passes automated testing/validation, and promotes through staging to production.</p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="/experience" class="btn btn-primary mb-3">My Experience</a>
                     <a href="{{ url_for('contact') }}" class="btn btn-outline-primary mb-3">Contact Me</a>
                 </div>
             </div>
@@ -27,22 +29,30 @@
 
 <section class="education-section py-5 bg-light">
     <div class="container">
-        <h2 class="section-title text-center mb-5" data-aos="fade-up">Education</h2>
+        <h2 class="section-title text-center mb-5" data-aos="fade-up">Background & Focus</h2>
         <div class="timeline">
             <div class="timeline-item" data-aos="fade-up">
                 <div class="timeline-marker"></div>
                 <div class="timeline-content">
-                    <h3 class="timeline-title">Bachelor of Technology in Computer Science</h3>
-                    <p class="timeline-subtitle">Guru Gobind Singh Indraprastha University | 2020 - 2024</p>
-                    <p>Studied core computer science subjects including data structures, algorithms, operating systems, and database management. Participated in various hackathons and coding competitions.</p>
+                    <h3 class="timeline-title">AEM Development (Sites + Assets + Headless)</h3>
+                    <p class="timeline-subtitle">Custom components • Templates • Sling Models • OSGi • Workflows • GraphQL</p>
+                    <p>Editable templates, policies, Content Fragments models, Experience Fragments, MSM live-copy rollouts, DAM metadata schemas & renditions, Dynamic Media, search with QueryBuilder / Oak indexes, SSO (SAML/OAuth/IMS), and integrations with Target, Analytics, Campaign and third-party REST/GraphQL APIs.</p>
                 </div>
             </div>
             <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
                 <div class="timeline-marker"></div>
                 <div class="timeline-content">
-                    <h3 class="timeline-title">Higher Secondary Education</h3>
-                    <p class="timeline-subtitle">CBSE Board | 2018 - 2020</p>
-                    <p>Completed higher secondary education with a focus on Physics, Chemistry, and Mathematics. Developed a strong foundation in analytical thinking and problem-solving.</p>
+                    <h3 class="timeline-title">Adobe Cloud Manager Operations</h3>
+                    <p class="timeline-subtitle">CI/CD Pipelines • Environments • Dispatcher • CDN/WAF • Observability</p>
+                    <p>Full-stack, front-end, web-tier and config pipelines; Dispatcher flexible-mode validation; CDN + traffic-filter rules; performance & load testing; content releases; log forwarding to Splunk/Datadog; uptime/SLO monitoring; BPA + SonarQube quality gates; zero-downtime production deployments.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="150">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Engineering Practices</h3>
+                    <p class="timeline-subtitle">Maven Archetype • Git • Jenkins / GitHub Actions • Sonar • Agile</p>
+                    <p>AEM project archetype, dispatcher SDK/validator, Cloud Manager CLI/API, code reviews, dispatcher caching strategy (TTL, auth, personalization), SEO / accessibility / Core Web Vitals, and documentation (HLD, runbooks, deployment plans).</p>
                 </div>
             </div>
         </div>
@@ -50,65 +60,13 @@
 </section>
 
 <style>
-.profile-image-container {
-    text-align: center;
-    padding: 20px;
-}
-
-.profile-image {
-    width: 280px;
-    height: 280px;
-    object-fit: cover;
-    border: 5px solid #fff;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease;
-}
-
-.profile-image:hover {
-    transform: scale(1.05);
-}
-
-.timeline {
-    position: relative;
-    padding-left: 30px;
-    margin-left: 20px;
-}
-
-.timeline:before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0;
-    height: 100%;
-    width: 2px;
-    background: #3498db;
-}
-
-.timeline-item {
-    position: relative;
-    margin-bottom: 40px;
-}
-
-.timeline-marker {
-    position: absolute;
-    left: -31px;
-    top: 0;
-    width: 16px;
-    height: 16px;
-    border-radius: 50%;
-    background: #3498db;
-    border: 3px solid #fff;
-}
-
-.timeline-title {
-    margin-bottom: 5px;
-    color: #2c3e50;
-}
-
-.timeline-subtitle {
-    color: #7f8c8d;
-    font-style: italic;
-    margin-bottom: 15px;
-}
+.avatar-circle{width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,#EB1000,#470000);display:flex;align-items:center;justify-content:center;color:#fff;font-size:4rem;font-weight:700;border:6px solid #fff;box-shadow:0 5px 20px rgba(235,16,0,.3)}
+.profile-image-container{border-top:5px solid #EB1000}
+.timeline{position:relative;padding-left:30px;margin-left:20px}
+.timeline:before{content:'';position:absolute;left:0;top:0;height:100%;width:2px;background:#EB1000}
+.timeline-item{position:relative;margin-bottom:30px}
+.timeline-marker{position:absolute;left:-31px;top:0;width:16px;height:16px;border-radius:50%;background:#EB1000;border:3px solid #fff}
+.timeline-title{margin-bottom:5px;color:#2c3e50}
+.timeline-subtitle{color:#7f8c8d;font-style:italic;margin-bottom:10px}
 </style>
-{% endblock %} 
+{% endblock %}
