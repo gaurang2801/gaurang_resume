@@ -39,6 +39,8 @@ def about():
     return render_template('about.html')
 
 @app.route('/shivam-singh')
+@app.route('/shivam_singh')
+@app.route('/shivam')
 def shivam_singh():
     return render_template('shivam_singh.html')
 
